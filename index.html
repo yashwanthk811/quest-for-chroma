@@ -16,7 +16,7 @@
         </p>
       </div>
     </header>
-
+ 
     <!-- Main Content -->
     <main class="app-main">
       <section class="search-section">
@@ -45,7 +45,7 @@
             Search
           </button>
         </form>
-
+ 
         <!-- Quick Pick Category Chips -->
         <div class="category-chips" aria-label="Popular Search Topics">
           <span class="chip-label">Popular:</span>
@@ -56,13 +56,15 @@
           <button type="button" class="chip">Minimalist</button>
         </div>
       </section>
-
-      <!-- Status Bar -->
+ 
+      <!-- Status Bar (the "page v2" text proves this file version is live) -->
       <div class="results-header">
-        <span id="result-count" class="result-count">Ready to search</span>
+        <span id="result-count" class="result-count"
+          >Ready to search (page v2)</span
+        >
       </div>
-
-      <!-- State 1: Initial & Empty State Container -->
+ 
+      <!-- Empty / initial state -->
       <div id="empty-state" class="status-box">
         <div class="status-icon">🔍</div>
         <h2 id="empty-title">Search to see results</h2>
@@ -104,7 +106,7 @@
         aria-busy="false"
       ></div>
     </main>
-
+ 
     <script src="script.js"></script>
   </body>
 </html>

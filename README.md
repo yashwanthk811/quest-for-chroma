@@ -2,8 +2,8 @@
 
 ### Links
 
-- **Live Site:** https://yashwanthk26301053-wq.github.io/chroma-quest/
-- **GitHub Repository:** https://github.com/yashwanthk26301053-wq/chroma-quest
+- **Live Site:** https://yashwanthk811.github.io/chroma-quest/
+- **GitHub Repository:** https://github.com/yashwanthk811/chroma-quest
 
 ### Part 3 Features Implemented
 
